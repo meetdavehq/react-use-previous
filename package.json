@@ -1,0 +1,24 @@
+{
+  "name": "@meetdavehq/react-use-previous",
+  "version": "1.0.0",
+  "description": "React usePrevious hook — access the previous render value",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js",
+      "default": "./src/index.js"
+    }
+  },
+  "files": ["src/index.js", "src/index.d.ts", "README.md", "LICENSE"],
+  "sideEffects": false,
+  "scripts": { "test": "node --test src/index.test.js" },
+  "peerDependencies": { "react": ">=17.0.0" },
+  "keywords": ["react", "hooks", "usePrevious", "previous"],
+  "author": { "name": "Dave", "email": "olumefundavid@gmail.com", "url": "https://meetdave.space" },
+  "homepage": "https://meetdave.space",
+  "repository": { "type": "git", "url": "https://github.com/meetdavehq/react-use-previous.git" },
+  "license": "MIT"
+}
