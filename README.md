@@ -4,11 +4,17 @@
 [![Build100](https://img.shields.io/badge/Build100-%2339-blue)](#)
 [![Portfolio](https://img.shields.io/badge/portfolio-meetdave.space-purple)](https://meetdave.space)
 
-> **React package:** `usePrevious` — compare old vs new values in effects.
+> **React package:** `usePrevious` so effects can compare old vs new values.
 
-## Source of the problem
+## About
 
-[SO — Compare oldValues and newValues on React hooks useEffect](https://stackoverflow.com/questions/53446020/how-to-compare-oldvalues-and-newvalues-on-react-hooks-useeffect)
+| | |
+|---|---|
+| **Problem** | Hooks have no built-in “previous props/state”. Broken ref update order causes effects to miss changes or fire twice. |
+| **Solution** | `usePrevious(value)` returns last render’s value (`undefined` on first render) with the correct ref + effect pattern. |
+| **Full write-up** | [ABOUT.md](ABOUT.md) |
+
+**Source:** [oldValues vs newValues in useEffect](https://stackoverflow.com/questions/53446020/how-to-compare-oldvalues-and-newvalues-on-react-hooks-useeffect)
 
 ## Installation
 

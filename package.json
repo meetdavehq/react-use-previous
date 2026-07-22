@@ -1,7 +1,7 @@
 {
   "name": "@meetdavehq/react-use-previous",
   "version": "1.0.0",
-  "description": "React usePrevious hook — access the previous render value",
+  "description": "Problem: React hooks lack previous-value access. Solution: usePrevious for old vs new comparisons in effects.",
   "type": "module",
   "main": "./src/index.js",
   "types": "./src/index.d.ts",
